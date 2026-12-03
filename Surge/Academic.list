@@ -1,0 +1,61 @@
+# Web of Science
+DOMAIN-SUFFIX,webofscience.com
+DOMAIN-SUFFIX,webofknowledge.com
+DOMAIN-SUFFIX,clarivate.com
+DOMAIN-SUFFIX,clarivate.net
+
+# IEEE Xplore
+DOMAIN-SUFFIX,ieee.org
+
+# ScienceDirect / Elsevier
+DOMAIN-SUFFIX,sciencedirect.com
+DOMAIN-SUFFIX,sciencedirectassets.com
+DOMAIN-SUFFIX,elsevier.com
+DOMAIN-SUFFIX,els-cdn.com
+
+# Engineering Village / EI
+DOMAIN-SUFFIX,engineeringvillage.com
+
+# SpringerLink
+DOMAIN-SUFFIX,springer.com
+DOMAIN-SUFFIX,springernature.com
+DOMAIN-SUFFIX,springeropen.com
+
+# Nature
+DOMAIN-SUFFIX,nature.com
+
+# ProQuest
+DOMAIN-SUFFIX,proquest.com
+
+# SAGE Publications
+DOMAIN-SUFFIX,sagepub.com
+
+# Wiley Online Library
+DOMAIN-SUFFIX,wiley.com
+
+# JSTOR
+DOMAIN-SUFFIX,jstor.org
+DOMAIN-SUFFIX,ithaka.org
+
+# Taylor & Francis
+DOMAIN-SUFFIX,tandfonline.com
+DOMAIN-SUFFIX,taylorfrancis.com
+DOMAIN-SUFFIX,tandf.co.uk
+
+# EBSCOhost
+DOMAIN-SUFFIX,ebsco.com
+DOMAIN-SUFFIX,ebscohost.com
+
+# Science / AAAS
+DOMAIN-SUFFIX,science.org
+DOMAIN-SUFFIX,sciencemag.org
+DOMAIN-SUFFIX,aaas.org
+
+# ACM / ACS / RSC
+DOMAIN-SUFFIX,acm.org
+DOMAIN-SUFFIX,acs.org
+DOMAIN-SUFFIX,rsc.org
+
+# Emerald Insight
+DOMAIN-SUFFIX,emerald.com
+DOMAIN-SUFFIX,emeraldinsight.com
