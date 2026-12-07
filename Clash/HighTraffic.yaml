@@ -19,3 +19,11 @@ payload:
   - DOMAIN-SUFFIX,rosefile.net
   - DOMAIN-SUFFIX,rose29.top
   - DOMAIN-SUFFIX,down-node.com
+  - DOMAIN,stream1.misakaf.org
+  - DOMAIN,stream2.misakaf.org
+  - DOMAIN,stream3.misakaf.org
+  - DOMAIN,stream4.misakaf.org
+  - DOMAIN,a10.lion.wine
+  - DOMAIN,yar.puott.cc
+  - DOMAIN,ottlion.puott.cc
+  - DOMAIN,smart.lionsmart.cc

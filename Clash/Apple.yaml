@@ -105,7 +105,6 @@ payload:
   - PROCESS-NAME,com.apple.geod
   - PROCESS-NAME,lookupviewservice
   - PROCESS-NAME,LookupViewService
-  - PROCESS-NAME,App Store
   - PROCESS-NAME,music
   - PROCESS-NAME,Music
   - PROCESS-NAME,news
@@ -113,3 +112,7 @@ payload:
   - PROCESS-NAME,storedownloadd
   - PROCESS-NAME,tv
   - PROCESS-NAME,TV
+  - DOMAIN-KEYWORD,apple-relay
+  - DOMAIN-SUFFIX,apple-relay.apple.com
+  - DOMAIN-SUFFIX,apple-relay.cloudflare.com
+  - DOMAIN-SUFFIX,cp4.cloudflare.com

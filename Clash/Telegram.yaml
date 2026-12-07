@@ -23,3 +23,4 @@ payload:
   - IP-CIDR6,2a0a:f280:203::/48,no-resolve
   - PROCESS-NAME,nekox.messenger
   - PROCESS-NAME,telegram
+  - PROCESS-PATH,/Applications/Telegram.app/Contents/MacOS/Telegram

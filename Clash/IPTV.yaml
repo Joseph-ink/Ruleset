@@ -3,3 +3,6 @@ payload:
   - PROCESS-NAME,aptv Mac
   - PROCESS-NAME,GSE SMART IPTV
   - PROCESS-NAME,Kodi
+  - PROCESS-PATH,/Applications/APTV.app/Contents/MacOS/APTV
+  - PROCESS-PATH,/Applications/GSE SMART IPTV.app/Contents/MacOS/GSE SMART IPTV
+  - PROCESS-PATH,/Applications/Kodi.app/Contents/MacOS/Kodi
